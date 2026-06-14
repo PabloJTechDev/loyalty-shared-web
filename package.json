@@ -1,0 +1,29 @@
+{
+  "name": "@pablojtech/loyalty-shared-web",
+  "version": "0.1.0",
+  "description": "Shared UI, i18n, auth and metrics for the loyalty platform web apps",
+  "private": false,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    "./i18n": "./src/i18n/index.ts",
+    "./auth": "./src/auth/index.ts",
+    "./metrics": "./src/metrics/index.ts",
+    "./ui": "./src/ui/index.ts",
+    "./ui/state": "./src/ui/state/index.ts"
+  },
+  "peerDependencies": {
+    "next": ">=15.0.0",
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  },
+  "files": [
+    "src"
+  ],
+  "license": "MIT"
+}
