@@ -1,14 +1,20 @@
-import es from '@/messages/es';
-import en from '@/messages/en';
-import { defaultLocale, type Locale } from './config';
+import { defaultLocale, type Locale } from './config.js';
 
-const dictionaries = {
-  es,
-  en,
-} as const;
+export type Dictionary = Record<string, any>;
+export type Dictionaries = Record<Locale, Dictionary>;
 
-export type Dictionary = (typeof dictionaries)[Locale];
+const emptyDictionaries: Dictionaries = {
+  es: {},
+  en: {},
+};
 
-export function getDictionary(locale: Locale): Dictionary {
-  return dictionaries[locale] ?? dictionaries[defaultLocale];
+export function getDictionary(
+  locale: Locale,
+  dictionaries: Partial<Dictionaries> = emptyDictionaries,
+): Dictionary {
+  return (
+    dictionaries[locale] ??
+    dictionaries[defaultLocale] ??
+    emptyDictionaries[defaultLocale]
+  );
 }

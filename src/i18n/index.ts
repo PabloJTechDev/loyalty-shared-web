@@ -1,3 +1,3 @@
-export * from './config'
-export * from './dictionaries'
-export * from './format'
+export * from './config.js'
+export * from './dictionaries.js'
+export * from './format.js'

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { locales, type Locale } from '../i18n/config';
+import { locales, type Locale } from '../i18n/config.js';
 
 interface LocaleSwitcherProps {
   locale: Locale;
